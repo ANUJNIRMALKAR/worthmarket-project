@@ -8,7 +8,7 @@ class WorthMarketController extends Controller
 {
     public function home()
     {
-        $services = collect(WmrData::services())->where('featured', true)->values()->all();
+        $services = WmrData::services();
         $testimonials = WmrData::testimonials();
         return view('pages.home', compact('services', 'testimonials'));
     }
@@ -136,5 +136,18 @@ class WorthMarketController extends Controller
         abort_unless(isset($pages[$slug]), 404);
         $page = $pages[$slug];
         return view('pages.legal-page', compact('page', 'slug'));
+    }
+
+    public function allPages()
+    {
+        return view('pages.all-pages', [
+            'site' => WmrData::site(),
+            'services' => WmrData::services(),
+            'plans' => WmrData::pricingPlans(),
+            'testimonials' => WmrData::testimonials(),
+            'questions' => WmrData::riskQuestions(),
+            'complaints' => WmrData::complaintData(),
+            'legalPages' => WmrData::legalPages(),
+        ]);
     }
 }

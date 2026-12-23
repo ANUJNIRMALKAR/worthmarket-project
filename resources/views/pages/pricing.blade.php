@@ -26,7 +26,7 @@
                 @foreach($plans as $plan)
                     <div
                         data-filter-category="{{ $plan['category'] }}"
-                        class="flex flex-col justify-between overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-xs transition hover:border-[#1E3A8A]/40 hover:shadow-md"
+                        class="flex flex-col justify-between overflow-hidden rounded-2xl rounded-br-[3rem] border border-slate-200 bg-white shadow-xs transition hover:border-[#1E3A8A]/40 hover:shadow-md"
                     >
                         <div>
                             <div class="bg-[#0A192F] px-6 py-4 text-white">

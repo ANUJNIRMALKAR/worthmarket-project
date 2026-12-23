@@ -2,94 +2,124 @@
     $site = \App\Data\WmrData::site();
 @endphp
 
-<footer class="bg-[#0A192F] text-slate-300 border-t border-slate-800">
-    <div class="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
-        <div class="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
-            {{-- Col 1: Contact & SEBI Registration --}}
-            <div class="space-y-3 text-xs leading-relaxed">
-                <h3 class="font-heading text-sm font-bold tracking-wider text-white uppercase">Contact &amp; Registration</h3>
-                <p><strong class="text-white">Research Analyst:</strong> {{ $site['proprietor'] }} ({{ $site['entity_type'] }})</p>
-                <p><strong class="text-white">SEBI Reg. No.:</strong> <span class="font-mono text-blue-300">{{ $site['sebi_ra_no'] }}</span> (Former IA: {{ $site['former_ia_no'] }})</p>
-                <p><strong class="text-white">BSE Enlistment No.:</strong> <span class="font-mono text-blue-300">{{ $site['bse_enlistment'] }}</span></p>
-                <p><strong class="text-white">Validity:</strong> {{ $site['validity'] }}</p>
-                <p><strong class="text-white">Vadodara Office:</strong> {{ $site['address_vadodara'] }}</p>
-                <p><strong class="text-white">Indore Office:</strong> {{ $site['address_indore'] }}</p>
-                <p><strong class="text-white">SEBI Local Office:</strong> {{ $site['sebi_office'] }}</p>
-                <p class="pt-1">
-                    <strong class="text-white">Phone:</strong> <a href="tel:+91{{ $site['phone'] }}" class="text-blue-300 hover:underline">{{ $site['phone'] }}</a><br>
-                    <strong class="text-white">Email:</strong> <a href="mailto:{{ $site['email'] }}" class="text-blue-300 hover:underline">{{ $site['email'] }}</a>
-                </p>
+<footer class="relative mt-8 overflow-hidden bg-gradient-to-b from-[#0B2C6B] to-[#06183D] text-slate-200">
+    {{-- Top Curved Wave Accent --}}
+    <div class="w-full overflow-hidden leading-none bg-white">
+        <svg class="relative block h-8 w-full text-[#0B2C6B]" viewBox="0 0 1200 40" preserveAspectRatio="none" fill="currentColor">
+            <path d="M0,40 L0,15 C320,42 780,-10 1200,22 L1200,40 Z"></path>
+        </svg>
+    </div>
+
+    <div class="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
+        {{-- Top Brand & Trust Strip (Matching Mockup Footer) --}}
+        <div class="flex flex-col items-start justify-between gap-6 border-b border-white/15 pb-8 md:flex-row md:items-center">
+            <div class="flex items-center gap-3">
+                <svg class="h-9 w-9 shrink-0" viewBox="0 0 48 48" fill="none">
+                    <path d="M6 15L14 35L22 20L29 33L40 12" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M32 12H41V21" stroke="#60A5FA" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <div class="leading-none">
+                    <span class="block font-heading text-base font-extrabold tracking-tight text-white">WORTH MARKET</span>
+                    <span class="mt-0.5 block text-[10px] font-bold tracking-[0.28em] text-blue-300 uppercase">RESEARCH</span>
+                </div>
             </div>
 
-            {{-- Col 2: Client Panel --}}
+            <div class="text-xs text-blue-100">
+                <p class="font-semibold text-white">Research &nbsp;•&nbsp; Analyze &nbsp;•&nbsp; Grow</p>
+                <p class="mt-0.5 text-blue-200/80">Your Trusted Market Research Partner • SEBI RA {{ $site['sebi_ra_no'] }}</p>
+            </div>
+
+            <div class="flex items-center gap-2.5">
+                <a href="{{ $site['whatsapp_url'] }}" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="flex h-8 w-8 items-center justify-center rounded-full bg-white text-[#0B2C6B] text-xs font-bold hover:bg-blue-200 transition">W</a>
+                <a href="{{ route('contact') }}" aria-label="Email" class="flex h-8 w-8 items-center justify-center rounded-full bg-white text-[#0B2C6B] text-xs font-bold hover:bg-blue-200 transition">@</a>
+                <a href="tel:+91{{ $site['phone'] }}" aria-label="Phone" class="flex h-8 w-8 items-center justify-center rounded-full bg-white text-[#0B2C6B] text-xs font-bold hover:bg-blue-200 transition">C</a>
+            </div>
+
+            <div class="flex items-center gap-2.5 rounded-xl bg-white/10 px-4 py-2 text-xs font-semibold text-white">
+                <span class="flex h-7 w-7 items-center justify-center rounded-lg bg-amber-400 text-[#06183D] font-bold">✓</span>
+                <div>
+                    <span class="block leading-tight">100% Secure</span>
+                    <span class="block text-[10px] font-normal text-blue-200">SEBI Compliant</span>
+                </div>
+            </div>
+        </div>
+
+        {{-- Compact Regulatory & Quick Links Grid --}}
+        <div class="mt-8 grid gap-8 text-xs md:grid-cols-2 lg:grid-cols-4">
+            <div class="space-y-1.5 text-blue-100/90">
+                <p class="font-bold text-white uppercase">Registration &amp; Offices</p>
+                <p>Proprietor: <strong class="text-white">{{ $site['proprietor'] }}</strong> ({{ $site['entity_type'] }})</p>
+                <p>SEBI RA: <span class="font-mono text-white">{{ $site['sebi_ra_no'] }}</span> | BSE: <span class="font-mono text-white">{{ $site['bse_enlistment'] }}</span></p>
+                <p>Vadodara: {{ $site['address_vadodara'] }}</p>
+                <p>Indore: {{ $site['address_indore'] }}</p>
+            </div>
+
             <div>
-                <h3 class="font-heading text-sm font-bold tracking-wider text-white uppercase">Client Panel</h3>
-                <ul class="mt-4 space-y-2.5 text-xs">
-                    <li><a href="{{ route('mitc') }}" class="hover:text-white transition">MITC (Client KYC Onboarding)</a></li>
-                    <li><a href="{{ route('service.agreement') }}" class="hover:text-white transition">Service Agreement</a></li>
-                    <li><a href="{{ route('risk.profile') }}" class="hover:text-white transition">Risk Profile Assessment</a></li>
-                    <li><a href="{{ route('mismatch.signature') }}" class="hover:text-white transition">Mismatch Signature Upload</a></li>
-                    <li><a href="{{ route('ipv') }}" class="hover:text-white transition">In-Person Verification (IPV)</a></li>
+                <p class="font-bold text-white uppercase">Client Panel</p>
+                <ul class="mt-2.5 space-y-1.5 text-blue-100/85">
+                    <li><a href="{{ route('mitc') }}" class="hover:text-white">MITC / Client KYC</a></li>
+                    <li><a href="{{ route('service.agreement') }}" class="hover:text-white">Service Agreement</a></li>
+                    <li><a href="{{ route('risk.profile') }}" class="hover:text-white">Risk Profile</a></li>
+                    <li><a href="{{ route('mismatch.signature') }}" class="hover:text-white">Mismatch Signature</a></li>
+                    <li><a href="{{ route('ipv') }}" class="hover:text-white">IPV Verification</a></li>
                 </ul>
             </div>
 
-            {{-- Col 3: Quick Links --}}
             <div>
-                <h3 class="font-heading text-sm font-bold tracking-wider text-white uppercase">Quick Links</h3>
-                <ul class="mt-4 space-y-2.5 text-xs">
-                    <li><a href="{{ route('services') }}" class="hover:text-white transition">Services Catalog</a></li>
-                    <li><a href="{{ route('pricing') }}" class="hover:text-white transition">Pricing Plans</a></li>
-                    <li><a href="{{ route('payment') }}" class="hover:text-white transition">Payment &amp; UPI QR</a></li>
-                    <li><a href="{{ route('research') }}" class="hover:text-white transition">Past Performance (TrackSheet)</a></li>
-                    <li><a href="{{ route('performance.login') }}" class="hover:text-white transition">WMR Special Holding</a></li>
-                    <li><a href="{{ route('complaint.board') }}" class="hover:text-white transition">SEBI Complaint Board</a></li>
-                    <li><a href="{{ route('grievance.redressal') }}" class="hover:text-white transition">Grievance Redressal</a></li>
+                <p class="font-bold text-white uppercase">Compliance</p>
+                <ul class="mt-2.5 space-y-1.5 text-blue-100/85">
+                    <li><a href="{{ route('complaint.board') }}" class="hover:text-white">SEBI Complaint Board</a></li>
+                    <li><a href="{{ route('investor.charter') }}" class="hover:text-white">Investor Charter</a></li>
+                    <li><a href="{{ route('annual.audit') }}" class="hover:text-white">Annual Compliance Audit</a></li>
+                    <li><a href="{{ route('grievance.redressal') }}" class="hover:text-white">Grievance Redressal</a></li>
+                    <li><a href="{{ route('legal.disclosure') }}" class="hover:text-white">SEBI Disclosure</a></li>
                 </ul>
             </div>
 
-            {{-- Col 4: Subscription News & WhatsApp --}}
             <div>
-                <h3 class="font-heading text-sm font-bold tracking-wider text-white uppercase">Subscription News</h3>
-                <p class="mt-4 text-xs leading-relaxed text-slate-400">
-                    Subscribe to our newsletter to receive important SEBI updates, market notes, and research announcements.
-                </p>
+                <p class="font-bold text-white uppercase">Policies &amp; Support</p>
+                <ul class="mt-2.5 space-y-1.5 text-blue-100/85">
+                    <li><a href="{{ route('legal.privacy') }}" class="hover:text-white">Privacy Policy</a></li>
+                    <li><a href="{{ route('legal.terms') }}" class="hover:text-white">Terms &amp; Conditions</a></li>
+                    <li><a href="{{ route('legal.disclaimer') }}" class="hover:text-white">Disclaimer</a></li>
+                    <li><a href="{{ route('legal.refund') }}" class="hover:text-white">Refund Policy</a></li>
+                    <li><button type="button" onclick="document.getElementById('myModalwmr').classList.remove('hidden')" class="hover:text-white text-left">WMR Messenger (Android)</button></li>
+                    <li><a href="{{ route('contact') }}" class="hover:text-white">Contact: {{ $site['phone'] }}</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
 
-                <form onsubmit="event.preventDefault(); document.getElementById('newsletter-static-msg').classList.remove('hidden');" class="mt-4 flex flex-col gap-2">
-                    <input
-                        type="email"
-                        name="email"
-                        required
-                        placeholder="Enter your email address"
-                        class="w-full rounded-xl border border-slate-700 bg-slate-900/70 px-3.5 py-2.5 text-xs text-white placeholder-slate-400 focus:border-blue-400 focus:outline-none"
-                    >
-                    <button type="submit" class="rounded-xl bg-[#2563EB] px-4 py-2.5 text-xs font-semibold text-white transition hover:bg-blue-500">
-                        Subscribe
+    {{-- WMR Messenger Modal (#myModalwmr parity) --}}
+    <div id="myModalwmr" class="fixed inset-0 z-50 hidden flex items-center justify-center bg-slate-950/70 p-4 backdrop-blur-xs">
+        <div class="w-full max-w-md overflow-hidden rounded-2xl bg-white text-slate-800 shadow-2xl">
+            <div class="flex items-center justify-between bg-[#0B2C6B] px-6 py-4 text-white">
+                <div>
+                    <p class="text-[10px] font-bold tracking-wider text-blue-200 uppercase">Official Delivery App</p>
+                    <h3 class="font-heading text-base font-bold">WMR Messenger</h3>
+                </div>
+                <button type="button" onclick="document.getElementById('myModalwmr').classList.add('hidden')" class="rounded-lg p-1 text-blue-200 hover:bg-white/10 hover:text-white">✕</button>
+            </div>
+            <div class="space-y-4 p-6 text-xs leading-relaxed text-slate-600">
+                <p>
+                    <strong class="text-[#0B2249]">WMR Messenger</strong> is our dedicated real-time research call delivery
+                    application. Please note that the WMR Messenger app currently runs only on <strong>Android</strong> devices.
+                </p>
+                <p>
+                    For activation or login assistance after completing your <a href="{{ route('mitc') }}" class="font-semibold text-[#1D70F5] underline">MITC / KYC</a>
+                    and <a href="{{ route('risk.profile') }}" class="font-semibold text-[#1D70F5] underline">Risk Profile</a>, contact our support desk on
+                    <span class="font-mono font-bold text-[#0B2249]">{{ $site['phone'] }}</span> or <span class="font-semibold">{{ $site['email'] }}</span>.
+                </p>
+                <div class="pt-2 text-right">
+                    <button type="button" onclick="document.getElementById('myModalwmr').classList.add('hidden')" class="rounded-full bg-[#0B2C6B] px-5 py-2 text-xs font-semibold text-white hover:bg-[#1D70F5]">
+                        Close
                     </button>
-                </form>
-
-                <p id="newsletter-static-msg" class="mt-2 hidden text-xs text-emerald-400">Subscribed to Worth Market Research updates.</p>
-
-                <div class="mt-5 flex items-center gap-3">
-                    <a href="{{ $site['whatsapp_url'] }}" target="_blank" rel="noopener noreferrer" class="rounded-lg border border-slate-700 bg-slate-900/60 px-3 py-1.5 text-xs font-medium text-emerald-400 hover:border-emerald-500 transition">
-                        WhatsApp Support
-                    </a>
-                    <a href="{{ route('contact') }}" class="rounded-lg border border-slate-700 bg-slate-900/60 px-3 py-1.5 text-xs font-medium text-blue-300 hover:border-blue-400 transition">
-                        Contact Desk
-                    </a>
                 </div>
             </div>
         </div>
     </div>
 
-    <div class="border-t border-slate-800 bg-[#061024] py-4">
-        <div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-2 px-4 text-xs text-slate-400 sm:flex-row sm:px-6 lg:px-8">
-            <p>&copy; {{ date('Y') }} {{ $site['name'] }}. All Rights Reserved.</p>
-            <div class="flex flex-wrap gap-4">
-                <a href="{{ route('legal.privacy') }}" class="hover:text-white">Privacy Policy</a>
-                <a href="{{ route('legal.terms') }}" class="hover:text-white">Terms</a>
-                <a href="{{ route('legal.disclaimer') }}" class="hover:text-white">Disclaimer</a>
-                <a href="{{ route('legal.refund') }}" class="hover:text-white">Refund Policy</a>
-            </div>
-        </div>
+    <div class="border-t border-white/10 bg-[#051333] py-3.5 text-center text-[11px] text-blue-200/80">
+        &copy; {{ date('Y') }} {{ $site['name'] }}. All Rights Reserved. | Investment in securities market are subject to market risks.
     </div>
 </footer>

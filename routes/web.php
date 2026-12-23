@@ -38,3 +38,28 @@ Route::get('/refund-policy', [WorthMarketController::class, 'legal'])->defaults(
 Route::get('/trading-principles', [WorthMarketController::class, 'legal'])->defaults('slug', 'trading-principles')->name('legal.trading');
 Route::get('/disclosure', [WorthMarketController::class, 'legal'])->defaults('slug', 'disclosure')->name('legal.disclosure');
 Route::get('/anti-money-laundering', [WorthMarketController::class, 'legal'])->defaults('slug', 'anti-money-laundering')->name('legal.aml');
+
+// All-in-One UI Artboard Showcase
+Route::get('/all-pages', [WorthMarketController::class, 'allPages'])->name('all.pages');
+
+// Legacy .php URL Compatibility Redirects (Exact URL Parity with worthmarketresearch.com)
+Route::redirect('/index.php', '/', 301);
+Route::redirect('/about.php', '/about', 301);
+Route::redirect('/services.php', '/services', 301);
+Route::redirect('/pricing.php', '/pricing', 301);
+Route::redirect('/pricing_table.php', '/pricing', 301);
+Route::redirect('/payment.php', '/payment', 301);
+Route::redirect('/contact.php', '/contact', 301);
+Route::redirect('/complaintdata.php', '/complaint-board', 301);
+Route::redirect('/content.php', '/investor-charter', 301);
+Route::redirect('/mitc.php', '/mitc', 301);
+Route::redirect('/service-agreement.php', '/service-agreement', 301);
+Route::redirect('/riskprofile.php', '/risk-profile', 301);
+Route::redirect('/mismatch_signature.php', '/mismatch-signature', 301);
+Route::redirect('/ipv.php', '/ipv', 301);
+Route::redirect('/research.php', '/research', 301);
+Route::redirect('/performancelogin.php', '/performance-login', 301);
+Route::get('/service-details.php', function (\Illuminate\Http\Request $request) {
+    $id = (int) $request->query('id', 1);
+    return redirect()->route('service.details', ['id' => $id], 301);
+});

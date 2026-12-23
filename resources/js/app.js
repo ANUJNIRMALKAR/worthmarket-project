@@ -3,6 +3,14 @@ import { createRoot } from 'react-dom/client';
 import DisclaimerModal from './components/DisclaimerModal';
 import RiskProfileWizard from './components/RiskProfileWizard';
 import PaymentQrSection from './components/PaymentQrSection';
+import EndlessCarousel from './components/EndlessCarousel';
+
+// Mount Endless Carousel on Home Page
+const carouselEl = document.getElementById('wmr-endless-carousel');
+if (carouselEl) {
+    const services = JSON.parse(carouselEl.dataset.services || '[]');
+    createRoot(carouselEl).render(React.createElement(EndlessCarousel, { services }));
+}
 
 // Mount SEBI Disclaimer Modal
 const disclaimerEl = document.getElementById('wmr-disclaimer-modal');

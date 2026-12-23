@@ -25,7 +25,7 @@
                 @foreach($services as $svc)
                     <div
                         data-filter-category="{{ $svc['category'] }}"
-                        class="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-6 shadow-xs transition hover:-translate-y-0.5 hover:border-[#1E3A8A]/40 hover:shadow-md"
+                        class="flex flex-col justify-between rounded-2xl rounded-br-[3rem] border border-slate-200 bg-white p-6 shadow-xs transition hover:-translate-y-0.5 hover:border-[#1E3A8A]/40 hover:shadow-md"
                     >
                         <div>
                             <div class="flex items-center justify-between">
