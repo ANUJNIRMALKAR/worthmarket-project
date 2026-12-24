@@ -7,24 +7,24 @@
 
     <section class="bg-white py-16">
         <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-            <div class="overflow-hidden rounded-3xl border border-slate-200/80 bg-[#F8FAFC] shadow-sm">
+            <div class="overflow-hidden rounded-3xl border border-slate-200/90 bg-white shadow-lg shadow-slate-900/5">
                 {{-- Top: Upward-Moving Vertical Carousel --}}
                 <div
                     id="about-vertical-carousel"
-                    class="relative overflow-hidden bg-gradient-to-br from-[#061024] via-[#0B2C6B] to-[#1D4ED8] text-white"
+                    class="relative overflow-hidden bg-gradient-to-br from-[#04102B] via-[#0B2C6B] to-[#1D4ED8] text-white"
                 >
                     {{-- Subtle decorative radial glow --}}
-                    <div class="pointer-events-none absolute -top-20 -right-20 h-64 w-64 rounded-full bg-blue-400/20 blur-3xl"></div>
+                    <div class="pointer-events-none absolute -top-20 -right-20 h-64 w-64 rounded-full bg-sky-400/20 blur-3xl"></div>
                     <div class="pointer-events-none absolute -bottom-20 -left-20 h-64 w-64 rounded-full bg-indigo-500/20 blur-3xl"></div>
 
-                    <div class="relative h-[320px] sm:h-[230px] overflow-hidden">
+                    <div class="relative h-[340px] sm:h-[245px] overflow-hidden">
                         <div
                             id="about-vertical-track"
                             class="transition-transform duration-700 ease-in-out will-change-transform"
                             style="transform: translateY(0%);"
                         >
                             {{-- Slide 1 --}}
-                            <div class="flex h-[320px] sm:h-[230px] flex-col justify-center gap-4 px-6 py-6 sm:flex-row sm:items-center sm:justify-between sm:gap-8 sm:px-10 pr-14 sm:pr-16">
+                            <div class="flex h-[340px] sm:h-[245px] flex-col justify-center gap-4 px-6 py-6 sm:flex-row sm:items-center sm:justify-between sm:gap-8 sm:px-10 pr-14 sm:pr-16">
                                 <div class="min-w-0 flex-1">
                                     <div class="flex flex-wrap items-center gap-2.5">
                                         <span class="inline-flex items-center gap-1.5 rounded-full border border-white/20 bg-white/10 px-3 py-1 text-[10px] font-bold tracking-wider uppercase backdrop-blur-xs">
@@ -42,17 +42,17 @@
                                         Disciplined technical &amp; fundamental calls across Equity Cash, Stock Futures, Stock Options, Index, and MCX Commodity markets.
                                     </p>
                                 </div>
-                                <div class="h-28 w-full shrink-0 overflow-hidden rounded-2xl border border-white/20 bg-[#0A192F]/50 shadow-lg sm:h-40 sm:w-64 lg:w-76">
+                                <div class="relative h-32 w-full shrink-0 overflow-hidden rounded-2xl border border-white/25 bg-white/10 p-1 shadow-2xl backdrop-blur-xs sm:h-44 sm:w-72 lg:w-80">
                                     <img
-                                        src="{{ asset('images/carousel/stock-cash.jpg') }}"
-                                        alt="Equity and Market Research Desk"
-                                        class="h-full w-full object-cover object-center"
+                                        src="{{ asset('images/heroes/annual-audit.jpg') }}"
+                                        alt="Financial Research Analyst Reviewing Market Data"
+                                        class="h-full w-full rounded-xl object-cover object-top"
                                     />
                                 </div>
                             </div>
 
                             {{-- Slide 2 --}}
-                            <div class="flex h-[320px] sm:h-[230px] flex-col justify-center gap-4 px-6 py-6 sm:flex-row sm:items-center sm:justify-between sm:gap-8 sm:px-10 pr-14 sm:pr-16">
+                            <div class="flex h-[340px] sm:h-[245px] flex-col justify-center gap-4 px-6 py-6 sm:flex-row sm:items-center sm:justify-between sm:gap-8 sm:px-10 pr-14 sm:pr-16">
                                 <div class="min-w-0 flex-1">
                                     <div class="flex flex-wrap items-center gap-2.5">
                                         <span class="inline-flex items-center gap-1.5 rounded-full border border-white/20 bg-white/10 px-3 py-1 text-[10px] font-bold tracking-wider uppercase backdrop-blur-xs">
@@ -70,17 +70,17 @@
                                         Mandatory MITC, Risk Assessment, Service Agreement, and IPV before onboarding so every client receives suitable research.
                                     </p>
                                 </div>
-                                <div class="h-28 w-full shrink-0 overflow-hidden rounded-2xl border border-white/20 bg-[#0A192F]/50 shadow-lg sm:h-40 sm:w-64 lg:w-76">
+                                <div class="relative h-32 w-full shrink-0 overflow-hidden rounded-2xl border border-white/25 bg-white/10 p-1 shadow-2xl backdrop-blur-xs sm:h-44 sm:w-72 lg:w-80">
                                     <img
-                                        src="{{ asset('images/carousel/holding.jpg') }}"
-                                        alt="Transparent KYC and Client Risk Profiling"
-                                        class="h-full w-full object-cover object-center"
+                                        src="{{ asset('images/heroes/complaint-board.jpg') }}"
+                                        alt="Market Research & Compliance Desk"
+                                        class="h-full w-full rounded-xl object-cover object-center"
                                     />
                                 </div>
                             </div>
 
                             {{-- Slide 3 --}}
-                            <div class="flex h-[320px] sm:h-[230px] flex-col justify-center gap-4 px-6 py-6 sm:flex-row sm:items-center sm:justify-between sm:gap-8 sm:px-10 pr-14 sm:pr-16">
+                            <div class="flex h-[340px] sm:h-[245px] flex-col justify-center gap-4 px-6 py-6 sm:flex-row sm:items-center sm:justify-between sm:gap-8 sm:px-10 pr-14 sm:pr-16">
                                 <div class="min-w-0 flex-1">
                                     <div class="flex flex-wrap items-center gap-2.5">
                                         <span class="inline-flex items-center gap-1.5 rounded-full border border-white/20 bg-white/10 px-3 py-1 text-[10px] font-bold tracking-wider uppercase backdrop-blur-xs">
@@ -98,11 +98,11 @@
                                         Actionable, timely research levels designed to eliminate guesswork and support consistent, risk-managed trading decisions.
                                     </p>
                                 </div>
-                                <div class="h-28 w-full shrink-0 overflow-hidden rounded-2xl border border-white/20 bg-[#0A192F]/50 shadow-lg sm:h-40 sm:w-64 lg:w-76">
+                                <div class="relative h-32 w-full shrink-0 overflow-hidden rounded-2xl border border-white/25 bg-white/10 p-1 shadow-2xl backdrop-blur-xs sm:h-44 sm:w-72 lg:w-80">
                                     <img
-                                        src="{{ asset('images/carousel/index.jpg') }}"
-                                        alt="Structured Index and Trading Levels"
-                                        class="h-full w-full object-cover object-center"
+                                        src="{{ asset('images/heroes/research.jpg') }}"
+                                        alt="Equity & Index Technical Research Terminal"
+                                        class="h-full w-full rounded-xl object-cover object-center"
                                     />
                                 </div>
                             </div>
@@ -118,9 +118,9 @@
                 </div>
 
                 {{-- Bottom: Overview Content --}}
-                <div class="border-t border-slate-200/80 bg-[#F8FAFC] p-7 sm:p-10">
-                    <div class="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
-                        <div class="max-w-3xl">
+                <div class="border-t border-slate-200/80 bg-white p-7 sm:p-10">
+                    <div class="grid items-end gap-8 lg:grid-cols-12">
+                        <div class="lg:col-span-8">
                             <span class="inline-flex items-center gap-2 rounded-full border border-blue-200/80 bg-blue-50/80 px-3 py-1 text-[11px] font-bold tracking-widest text-[#1E3A8A] uppercase">
                                 <span class="h-1.5 w-1.5 rounded-full bg-[#2563EB]"></span>
                                 Overview
@@ -138,13 +138,22 @@
                             </p>
                         </div>
 
-                        <div class="flex flex-wrap gap-2.5 lg:shrink-0">
-                            <span class="rounded-xl border border-slate-200 bg-white px-3.5 py-2 font-mono text-xs font-semibold text-[#0A192F] shadow-2xs">
-                                SEBI: INH000025841
-                            </span>
-                            <span class="rounded-xl border border-slate-200 bg-white px-3.5 py-2 font-mono text-xs font-semibold text-[#1E3A8A] shadow-2xs">
-                                BSE: 7032
-                            </span>
+                        <div class="rounded-2xl border border-slate-200/80 bg-[#F8FAFC] p-4 lg:col-span-4">
+                            <p class="text-[10px] font-bold tracking-wider text-slate-400 uppercase">Verified Registrations</p>
+                            <div class="mt-2.5 space-y-2 text-xs">
+                                <div class="flex items-center justify-between gap-2">
+                                    <span class="text-slate-500">SEBI RA</span>
+                                    <span class="font-mono font-bold text-[#0A192F]">INH000025841</span>
+                                </div>
+                                <div class="flex items-center justify-between gap-2 border-t border-slate-200/70 pt-2">
+                                    <span class="text-slate-500">Former IA</span>
+                                    <span class="font-mono font-semibold text-[#1E3A8A]">INA000013651</span>
+                                </div>
+                                <div class="flex items-center justify-between gap-2 border-t border-slate-200/70 pt-2">
+                                    <span class="text-slate-500">BSE Enlistment</span>
+                                    <span class="font-mono font-bold text-[#0A192F]">7032</span>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>

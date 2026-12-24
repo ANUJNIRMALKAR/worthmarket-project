@@ -4,6 +4,20 @@
 
 {{-- Sticky White Fintech Navbar --}}
 <header class="sticky top-0 z-40 border-b border-slate-200/80 bg-white/95 backdrop-blur-md">
+    <div class="border-b border-white/10 bg-[#04102B] py-1.5 text-xs text-slate-200">
+        <marquee behavior="scroll" direction="left" scrollamount="5" onmouseover="this.stop();" onmouseout="this.start();" class="block">
+            <span class="inline-flex items-center gap-6">
+                <span>
+                    Call: <a href="tel:+91{{ $site['phone'] }}" class="font-mono font-semibold text-sky-300 hover:underline">+91 {{ $site['phone'] }}</a>
+                </span>
+                <span class="text-slate-500">|</span>
+                <span>
+                    Email: <a href="mailto:{{ $site['email'] }}" class="font-semibold text-sky-300 hover:underline">{{ $site['email'] }}</a>
+                </span>
+            </span>
+        </marquee>
+    </div>
+
     <div class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-8">
         {{-- Left: Custom W-Chart Logo --}}
         <a href="{{ route('home') }}" class="flex items-center gap-2.5 group shrink-0">
