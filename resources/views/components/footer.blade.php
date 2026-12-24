@@ -290,15 +290,15 @@
             </div>
             <div class="space-y-4 p-6 text-xs leading-relaxed text-slate-600">
                 <p>
-                    <strong class="text-[#0B2249]">WMR Messenger</strong> is our dedicated real-time research call delivery
-                    application. Please note that the WMR Messenger app currently runs only on <strong>Android</strong> devices.
+                    <strong class="text-[#0B2249]">Remember:-</strong> Password Must Be Your First 5 Digit Mobile Number &amp; First 5 Digit PAN Number (IN CAPITAL).
                 </p>
                 <p>
-                    For activation or login assistance after completing your <a href="{{ route('mitc') }}" class="font-semibold text-[#1D70F5] underline">MITC / KYC</a>
-                    and <a href="{{ route('risk.profile') }}" class="font-semibold text-[#1D70F5] underline">Risk Profile</a>, contact our support desk on
-                    <span class="font-mono font-bold text-[#0B2249]">{{ $site['phone'] }}</span> or <span class="font-semibold">{{ $site['email'] }}</span>.
+                    <strong class="text-[#0B2249]">Kindly Note:-</strong> Currently Our WMR MESSENGER Application Is Working On Android App.
                 </p>
-                <div class="pt-2 text-right">
+                <div class="flex items-center justify-end gap-3 pt-2">
+                    <a href="https://www.worthmarketresearch.com/wmr_mesenger.apk" target="_blank" rel="noopener noreferrer" class="rounded-full bg-[#1D70F5] px-5 py-2 text-xs font-semibold text-white hover:bg-[#0B2C6B]">
+                        Click To Download
+                    </a>
                     <button type="button" onclick="document.getElementById('myModalwmr').classList.add('hidden')" class="rounded-full bg-[#0B2C6B] px-5 py-2 text-xs font-semibold text-white hover:bg-[#1D70F5]">
                         Close
                     </button>

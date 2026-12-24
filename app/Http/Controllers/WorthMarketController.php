@@ -78,11 +78,11 @@ class WorthMarketController extends Controller
     public function grievanceRedressal()
     {
         $matrix = [
-            ['designation' => 'Customer Care', 'name' => 'Ayusman Das', 'address' => 'Mahalaxmi Nagar, Indore, MP 452010', 'contact' => '+91 7089789789', 'email' => 'support@worthmarketresearch.com', 'hours' => 'Mon–Fri, 9:30 AM – 6:00 PM'],
-            ['designation' => 'Head of Customer Care', 'name' => 'Ayusman Das', 'address' => 'Mahalaxmi Nagar, Indore, MP 452010', 'contact' => '+91 7089789789', 'email' => 'support@worthmarketresearch.com', 'hours' => 'Mon–Fri, 9:30 AM – 6:00 PM'],
-            ['designation' => 'Compliance Officer', 'name' => 'Ayusman Das', 'address' => 'Mahalaxmi Nagar, Indore, MP 452010', 'contact' => '+91 7089789789', 'email' => 'support@worthmarketresearch.com', 'hours' => 'Mon–Fri, 9:30 AM – 6:00 PM'],
-            ['designation' => 'Principal Officer', 'name' => 'Ayusman Das', 'address' => 'Mahalaxmi Nagar, Indore, MP 452010', 'contact' => '+91 7089789789', 'email' => 'support@worthmarketresearch.com', 'hours' => 'Mon–Fri, 9:30 AM – 6:00 PM'],
-            ['designation' => 'CEO', 'name' => '-', 'address' => '-', 'contact' => '-', 'email' => '-', 'hours' => '-'],
+            ['designation' => 'Customer Care', 'name' => 'Ayusman Das', 'address' => '614-MR-3 Mahalaxmi Nagar, Indore, Madhya Pradesh, 452010', 'contact' => '91 7089789789', 'email' => 'Worthmarketresearch.ra@gmail.com', 'hours' => 'Mon-Sat 09AM – 05 PM'],
+            ['designation' => 'Head of Customer Care', 'name' => 'Ayusman Das', 'address' => '614-MR-3 Mahalaxmi Nagar, Indore, Madhya Pradesh, 452010', 'contact' => '91 7089789789', 'email' => 'Worthmarketresearch.ra@gmail.com', 'hours' => 'Mon-Sat 09AM – 05 PM'],
+            ['designation' => 'Compliance Officer', 'name' => 'Ayusman Das', 'address' => '614-MR-3 Mahalaxmi Nagar, Indore, Madhya Pradesh, 452010', 'contact' => '91 7089789789', 'email' => 'Worthmarketresearch.ra@gmail.com', 'hours' => 'Mon-Sat 09AM – 05 PM'],
+            ['designation' => 'CEO', 'name' => '–', 'address' => '–', 'contact' => '–', 'email' => '–', 'hours' => '–'],
+            ['designation' => 'Principal Officer', 'name' => 'Ayusman Das', 'address' => '614-MR-3 Mahalaxmi Nagar, Indore, Madhya Pradesh, 452010', 'contact' => '91 7089789789', 'email' => 'Worthmarketresearch.ra@gmail.com', 'hours' => 'Mon-Sat 09AM – 05 PM'],
         ];
         return view('pages.grievance-redressal', compact('matrix'));
     }

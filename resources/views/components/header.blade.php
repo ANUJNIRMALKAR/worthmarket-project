@@ -36,101 +36,113 @@
             </div>
         </a>
 
-        {{-- Center: Clean Nav Links --}}
-        <nav class="hidden lg:flex items-center gap-1.5 text-[13px] font-semibold text-slate-600">
-            <a href="{{ route('home') }}" class="px-3 py-1.5 transition {{ request()->routeIs('home') ? 'border-b-2 border-[#1D70F5] text-[#0B2249] font-bold' : 'hover:text-[#0B2249]' }}">
-                Home
+        {{-- Center: Exact Nav Links & Dropdowns --}}
+        <nav class="hidden lg:flex items-center gap-0.5 xl:gap-1.5 text-[11px] xl:text-xs font-semibold text-slate-600 whitespace-nowrap">
+            <a href="{{ route('home') }}" class="px-2 xl:px-2.5 py-1.5 transition {{ request()->routeIs('home') ? 'border-b-2 border-[#1D70F5] text-[#0B2249] font-bold' : 'hover:text-[#0B2249]' }}">
+                HOME
             </a>
-            <a href="{{ route('about') }}" class="px-3 py-1.5 transition {{ request()->routeIs('about') ? 'rounded-full bg-[#1D70F5] text-white shadow-xs' : 'hover:text-[#0B2249]' }}">
-                About
+            <a href="{{ route('about') }}" class="px-2 xl:px-2.5 py-1.5 transition {{ request()->routeIs('about') ? 'rounded-full bg-[#1D70F5] text-white shadow-xs' : 'hover:text-[#0B2249]' }}">
+                ABOUT
+            </a>
+            <a href="{{ route('services') }}" class="px-2 xl:px-2.5 py-1.5 transition {{ request()->routeIs('services*') ? 'rounded-full bg-[#1D70F5] text-white shadow-xs' : 'hover:text-[#0B2249]' }}">
+                SERVICES
+            </a>
+            <a href="{{ route('pricing') }}" class="px-2 xl:px-2.5 py-1.5 transition {{ request()->routeIs('pricing') ? 'rounded-full bg-[#1D70F5] text-white shadow-xs' : 'hover:text-[#0B2249]' }}">
+                PRICING
+            </a>
+            <a href="{{ route('payment') }}" class="px-2 xl:px-2.5 py-1.5 transition {{ request()->routeIs('payment') ? 'rounded-full bg-[#1D70F5] text-white shadow-xs' : 'hover:text-[#0B2249]' }}">
+                PAYMENT
+            </a>
+            <a href="{{ route('complaint.board') }}" class="px-2 xl:px-2.5 py-1.5 transition {{ request()->routeIs('complaint.board') ? 'rounded-full bg-[#1D70F5] text-white shadow-xs' : 'hover:text-[#0B2249]' }}">
+                COMPLAINT BOARD
+            </a>
+            <a href="{{ route('investor.charter') }}" class="px-2 xl:px-2.5 py-1.5 transition {{ request()->routeIs('investor.charter') ? 'rounded-full bg-[#1D70F5] text-white shadow-xs' : 'hover:text-[#0B2249]' }}">
+                INVESTOR CHARTER
             </a>
 
-            {{-- Services Dropdown --}}
+            {{-- CLIENT PANEL Dropdown --}}
             <div class="relative group">
-                <a href="{{ route('services') }}" class="inline-flex items-center gap-1 px-3 py-1.5 transition {{ request()->routeIs('services*') ? 'rounded-full bg-[#1D70F5] text-white shadow-xs' : 'hover:text-[#0B2249]' }}">
-                    Services
-                    <svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
-                </a>
-                <div class="invisible absolute left-0 top-full w-56 pt-2 opacity-0 transition-all group-hover:visible group-hover:opacity-100">
-                    <div class="rounded-2xl border border-slate-200 bg-white p-2 shadow-xl">
-                        <a href="{{ route('services') }}" class="block rounded-xl px-3 py-2 text-xs font-semibold text-[#0B2249] hover:bg-blue-50">All 14 Research Packs</a>
-                        <a href="{{ route('research') }}" class="block rounded-xl px-3 py-2 text-xs font-medium text-slate-600 hover:bg-blue-50 hover:text-[#0B2249]">Past Performance (TrackSheet)</a>
-                        <a href="{{ route('upcoming.ipo') }}" class="block rounded-xl px-3 py-2 text-xs font-medium text-slate-600 hover:bg-blue-50 hover:text-[#0B2249]">Upcoming IPO Watch</a>
-                    </div>
-                </div>
-            </div>
-
-            <a href="{{ route('pricing') }}" class="px-3 py-1.5 transition {{ request()->routeIs('pricing') ? 'rounded-full bg-[#1D70F5] text-white shadow-xs' : 'hover:text-[#0B2249]' }}">
-                Plans
-            </a>
-            <a href="{{ route('payment') }}" class="px-3.5 py-1.5 transition {{ request()->routeIs('payment') ? 'rounded-full bg-[#1D70F5] text-white shadow-sm' : 'hover:text-[#0B2249]' }}">
-                Payment
-            </a>
-
-            {{-- Client & Compliance Dropdown --}}
-            <div class="relative group">
-                <button type="button" class="inline-flex items-center gap-1 px-3 py-1.5 hover:text-[#0B2249]">
-                    Compliance
-                    <svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                <button type="button" class="inline-flex items-center gap-1 px-2 xl:px-2.5 py-1.5 transition hover:text-[#0B2249]">
+                    CLIENT PANEL
+                    <svg class="h-3 w-3" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
                 </button>
-                <div class="invisible absolute right-0 top-full w-64 pt-2 opacity-0 transition-all group-hover:visible group-hover:opacity-100">
-                    <div class="max-h-[75vh] overflow-y-auto rounded-2xl border border-slate-200 bg-white p-2 shadow-xl">
-                        <div class="px-3 py-1 text-[10px] font-bold tracking-wider text-slate-400 uppercase">Client Panel</div>
-                        <a href="{{ route('mitc') }}" class="block rounded-xl px-3 py-1.5 text-xs font-medium text-slate-700 hover:bg-blue-50 hover:text-[#0B2249]">MITC / Client KYC</a>
-                        <a href="{{ route('service.agreement') }}" class="block rounded-xl px-3 py-1.5 text-xs font-medium text-slate-700 hover:bg-blue-50 hover:text-[#0B2249]">Service Agreement</a>
-                        <a href="{{ route('risk.profile') }}" class="block rounded-xl px-3 py-1.5 text-xs font-medium text-slate-700 hover:bg-blue-50 hover:text-[#0B2249]">Risk Profile Wizard</a>
-                        <a href="{{ route('mismatch.signature') }}" class="block rounded-xl px-3 py-1.5 text-xs font-medium text-slate-700 hover:bg-blue-50 hover:text-[#0B2249]">Mismatch Signature</a>
-                        <a href="{{ route('ipv') }}" class="block rounded-xl px-3 py-1.5 text-xs font-medium text-slate-700 hover:bg-blue-50 hover:text-[#0B2249]">IPV Verification</a>
-                        <div class="my-1.5 border-t border-slate-100"></div>
-                        <div class="px-3 py-1 text-[10px] font-bold tracking-wider text-slate-400 uppercase">SEBI Disclosures</div>
-                        <a href="{{ route('complaint.board') }}" class="block rounded-xl px-3 py-1.5 text-xs font-medium text-slate-700 hover:bg-blue-50 hover:text-[#0B2249]">Complaint Board</a>
-                        <a href="{{ route('investor.charter') }}" class="block rounded-xl px-3 py-1.5 text-xs font-medium text-slate-700 hover:bg-blue-50 hover:text-[#0B2249]">Investor Charter</a>
-                        <a href="{{ route('annual.audit') }}" class="block rounded-xl px-3 py-1.5 text-xs font-medium text-slate-700 hover:bg-blue-50 hover:text-[#0B2249]">Annual Compliance Audit</a>
-                        <a href="{{ route('grievance.redressal') }}" class="block rounded-xl px-3 py-1.5 text-xs font-medium text-slate-700 hover:bg-blue-50 hover:text-[#0B2249]">Grievance Redressal</a>
-                        <a href="{{ route('legal.disclosure') }}" class="block rounded-xl px-3 py-1.5 text-xs font-medium text-slate-700 hover:bg-blue-50 hover:text-[#0B2249]">SEBI Disclosure</a>
-                        <a href="{{ route('legal.trading') }}" class="block rounded-xl px-3 py-1.5 text-xs font-medium text-slate-700 hover:bg-blue-50 hover:text-[#0B2249]">Trading Principles</a>
-                        <a href="{{ route('legal.aml') }}" class="block rounded-xl px-3 py-1.5 text-xs font-medium text-slate-700 hover:bg-blue-50 hover:text-[#0B2249]">Anti-Money Laundering</a>
+                <div class="invisible absolute left-0 top-full z-50 w-56 pt-2 opacity-0 transition-all group-hover:visible group-hover:opacity-100">
+                    <div class="rounded-2xl border border-slate-200 bg-white p-2 shadow-xl">
+                        <a href="{{ route('mitc') }}" class="block rounded-xl px-3.5 py-2 text-xs font-medium text-slate-700 hover:bg-blue-50 hover:text-[#0B2249]">MITC</a>
+                        <a href="{{ route('service.agreement') }}" class="block rounded-xl px-3.5 py-2 text-xs font-medium text-slate-700 hover:bg-blue-50 hover:text-[#0B2249]">SERVICE AGREEMENT</a>
+                        <a href="{{ route('risk.profile') }}" class="block rounded-xl px-3.5 py-2 text-xs font-medium text-slate-700 hover:bg-blue-50 hover:text-[#0B2249]">RISK PROFILE</a>
+                        <a href="{{ route('mismatch.signature') }}" class="block rounded-xl px-3.5 py-2 text-xs font-medium text-slate-700 hover:bg-blue-50 hover:text-[#0B2249]">Mismatch Signature</a>
+                        <a href="{{ route('ipv') }}" class="block rounded-xl px-3.5 py-2 text-xs font-medium text-slate-700 hover:bg-blue-50 hover:text-[#0B2249]">IPV</a>
                     </div>
                 </div>
             </div>
 
-            <a href="{{ route('contact') }}" class="px-3 py-1.5 transition {{ request()->routeIs('contact') ? 'rounded-full bg-[#1D70F5] text-white shadow-xs' : 'hover:text-[#0B2249]' }}">
-                Contact
-            </a>
+            {{-- MORE Dropdown --}}
+            <div class="relative group">
+                <button type="button" class="inline-flex items-center gap-1 px-2 xl:px-2.5 py-1.5 transition hover:text-[#0B2249]">
+                    MORE
+                    <svg class="h-3 w-3" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                </button>
+                <div class="invisible absolute right-0 top-full z-50 w-80 pt-2 opacity-0 transition-all group-hover:visible group-hover:opacity-100">
+                    <div class="max-h-[75vh] overflow-y-auto rounded-2xl border border-slate-200 bg-white p-2 shadow-xl">
+                        <a href="{{ route('contact') }}" class="block rounded-xl px-3.5 py-2 text-xs font-medium text-slate-700 hover:bg-blue-50 hover:text-[#0B2249]">CONTACT</a>
+                        <a href="{{ route('legal.privacy') }}" class="block rounded-xl px-3.5 py-2 text-xs font-medium text-slate-700 hover:bg-blue-50 hover:text-[#0B2249]">PRIVACY POLICY</a>
+                        <a href="{{ route('legal.terms') }}" class="block rounded-xl px-3.5 py-2 text-xs font-medium text-slate-700 hover:bg-blue-50 hover:text-[#0B2249]">TERMS &amp; CONDITIONS</a>
+                        <a href="{{ route('legal.disclaimer') }}" class="block rounded-xl px-3.5 py-2 text-xs font-medium text-slate-700 hover:bg-blue-50 hover:text-[#0B2249]">DISCLAIMER</a>
+                        <a href="{{ route('legal.refund') }}" class="block rounded-xl px-3.5 py-2 text-xs font-medium text-slate-700 hover:bg-blue-50 hover:text-[#0B2249]">REFUND-POLICY</a>
+                        <a href="{{ route('legal.trading') }}" class="block rounded-xl px-3.5 py-2 text-xs font-medium text-slate-700 hover:bg-blue-50 hover:text-[#0B2249]">TRADING PRINCIPLES OF OUR RECOMMENDATIONS</a>
+                        <a href="{{ route('legal.disclosure') }}" class="block rounded-xl px-3.5 py-2 text-xs font-medium text-slate-700 hover:bg-blue-50 hover:text-[#0B2249]">DISCLOSURE</a>
+                        <a href="{{ route('investor.charter') }}" class="block rounded-xl px-3.5 py-2 text-xs font-medium text-slate-700 hover:bg-blue-50 hover:text-[#0B2249]">INVESTOR CHARTER</a>
+                        <a href="{{ route('annual.audit') }}" class="block rounded-xl px-3.5 py-2 text-xs font-medium text-slate-700 hover:bg-blue-50 hover:text-[#0B2249]">ANNUAL COMPLIANCE AUDIT</a>
+                        <a href="{{ route('legal.aml') }}" class="block rounded-xl px-3.5 py-2 text-xs font-medium text-slate-700 hover:bg-blue-50 hover:text-[#0B2249]">ANTI MONEY LAUNDERING</a>
+                        <a href="{{ route('upcoming.ipo') }}" class="block rounded-xl px-3.5 py-2 text-xs font-medium text-slate-700 hover:bg-blue-50 hover:text-[#0B2249]">UPCOMING IPO</a>
+                        <a href="{{ route('grievance.redressal') }}" class="block rounded-xl px-3.5 py-2 text-xs font-medium text-slate-700 hover:bg-blue-50 hover:text-[#0B2249]">Grievance Redressal / Escalation Matrix</a>
+                        <a href="{{ route('performance.login') }}" class="block rounded-xl px-3.5 py-2 text-xs font-medium text-slate-700 hover:bg-blue-50 hover:text-[#0B2249]">WMR SPECIAL HOLDING</a>
+                    </div>
+                </div>
+            </div>
         </nav>
 
-        {{-- Right: Login & Get Started Pill Buttons --}}
-        <div class="flex items-center gap-2.5">
-            <a href="{{ route('performance.login') }}" class="hidden sm:inline-flex items-center gap-1.5 rounded-full border border-slate-300 bg-white px-4 py-1.5 text-xs font-bold text-[#0B2249] transition hover:border-[#1D70F5] hover:text-[#1D70F5]">
-                <svg class="h-3.5 w-3.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z" clip-rule="evenodd"/></svg>
-                Login
-            </a>
-            <a href="{{ route('risk.profile') }}" class="hidden sm:inline-flex items-center gap-1.5 rounded-full bg-gradient-to-r from-[#1D70F5] to-[#0B3B8C] px-4 py-1.5 text-xs font-bold text-white shadow-sm transition hover:opacity-95">
-                Get Started →
-            </a>
-
-            <button id="mobile-menu-toggle" type="button" class="inline-flex items-center justify-center rounded-xl border border-slate-200 p-2 text-[#0B2249] lg:hidden" aria-label="Toggle Menu">
+        {{-- Right: Mobile Menu Button --}}
+        <div class="flex items-center gap-2.5 lg:hidden">
+            <button id="mobile-menu-toggle" type="button" class="inline-flex items-center justify-center rounded-xl border border-slate-200 p-2 text-[#0B2249]" aria-label="Toggle Menu">
                 <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
             </button>
         </div>
     </div>
 
     {{-- Mobile Drawer --}}
-    <div id="mobile-menu-drawer" class="hidden border-t border-slate-200 bg-white px-4 py-4 lg:hidden">
-        <div class="grid gap-1 text-sm font-medium text-slate-700">
-            <a href="{{ route('home') }}" class="rounded-lg px-3 py-2 hover:bg-blue-50">Home</a>
-            <a href="{{ route('about') }}" class="rounded-lg px-3 py-2 hover:bg-blue-50">About</a>
-            <a href="{{ route('services') }}" class="rounded-lg px-3 py-2 hover:bg-blue-50">Services</a>
-            <a href="{{ route('pricing') }}" class="rounded-lg px-3 py-2 hover:bg-blue-50">Plans / Pricing</a>
-            <a href="{{ route('payment') }}" class="rounded-lg px-3 py-2 hover:bg-blue-50">Payment</a>
-            <a href="{{ route('contact') }}" class="rounded-lg px-3 py-2 hover:bg-blue-50">Contact</a>
-            <div class="my-2 border-t border-slate-100 pt-2 text-xs font-bold text-[#0B2249] uppercase">Client Panel &amp; Compliance</div>
-            <a href="{{ route('mitc') }}" class="rounded-lg px-3 py-1.5 text-xs hover:bg-blue-50">MITC / KYC</a>
-            <a href="{{ route('risk.profile') }}" class="rounded-lg px-3 py-1.5 text-xs hover:bg-blue-50">Risk Profile</a>
-            <a href="{{ route('service.agreement') }}" class="rounded-lg px-3 py-1.5 text-xs hover:bg-blue-50">Service Agreement</a>
-            <a href="{{ route('complaint.board') }}" class="rounded-lg px-3 py-1.5 text-xs hover:bg-blue-50">Complaint Board</a>
-            <a href="{{ route('investor.charter') }}" class="rounded-lg px-3 py-1.5 text-xs hover:bg-blue-50">Investor Charter</a>
-            <a href="{{ route('performance.login') }}" class="rounded-lg px-3 py-1.5 text-xs font-bold text-[#1D70F5]">Client Holding Login</a>
+    <div id="mobile-menu-drawer" class="hidden max-h-[80vh] overflow-y-auto border-t border-slate-200 bg-white px-4 py-4 lg:hidden">
+        <div class="grid gap-1 text-xs font-semibold text-slate-700">
+            <a href="{{ route('home') }}" class="rounded-lg px-3 py-2 hover:bg-blue-50">HOME</a>
+            <a href="{{ route('about') }}" class="rounded-lg px-3 py-2 hover:bg-blue-50">ABOUT</a>
+            <a href="{{ route('services') }}" class="rounded-lg px-3 py-2 hover:bg-blue-50">SERVICES</a>
+            <a href="{{ route('pricing') }}" class="rounded-lg px-3 py-2 hover:bg-blue-50">PRICING</a>
+            <a href="{{ route('payment') }}" class="rounded-lg px-3 py-2 hover:bg-blue-50">PAYMENT</a>
+            <a href="{{ route('complaint.board') }}" class="rounded-lg px-3 py-2 hover:bg-blue-50">COMPLAINT BOARD</a>
+            <a href="{{ route('investor.charter') }}" class="rounded-lg px-3 py-2 hover:bg-blue-50">INVESTOR CHARTER</a>
+
+            <div class="mt-2 border-t border-slate-100 pt-2 text-[11px] font-bold text-[#0B2249] uppercase">CLIENT PANEL</div>
+            <a href="{{ route('mitc') }}" class="rounded-lg px-3 py-1.5 hover:bg-blue-50">MITC</a>
+            <a href="{{ route('service.agreement') }}" class="rounded-lg px-3 py-1.5 hover:bg-blue-50">SERVICE AGREEMENT</a>
+            <a href="{{ route('risk.profile') }}" class="rounded-lg px-3 py-1.5 hover:bg-blue-50">RISK PROFILE</a>
+            <a href="{{ route('mismatch.signature') }}" class="rounded-lg px-3 py-1.5 hover:bg-blue-50">Mismatch Signature</a>
+            <a href="{{ route('ipv') }}" class="rounded-lg px-3 py-1.5 hover:bg-blue-50">IPV</a>
+
+            <div class="mt-2 border-t border-slate-100 pt-2 text-[11px] font-bold text-[#0B2249] uppercase">MORE</div>
+            <a href="{{ route('contact') }}" class="rounded-lg px-3 py-1.5 hover:bg-blue-50">CONTACT</a>
+            <a href="{{ route('legal.privacy') }}" class="rounded-lg px-3 py-1.5 hover:bg-blue-50">PRIVACY POLICY</a>
+            <a href="{{ route('legal.terms') }}" class="rounded-lg px-3 py-1.5 hover:bg-blue-50">TERMS &amp; CONDITIONS</a>
+            <a href="{{ route('legal.disclaimer') }}" class="rounded-lg px-3 py-1.5 hover:bg-blue-50">DISCLAIMER</a>
+            <a href="{{ route('legal.refund') }}" class="rounded-lg px-3 py-1.5 hover:bg-blue-50">REFUND-POLICY</a>
+            <a href="{{ route('legal.trading') }}" class="rounded-lg px-3 py-1.5 hover:bg-blue-50">TRADING PRINCIPLES OF OUR RECOMMENDATIONS</a>
+            <a href="{{ route('legal.disclosure') }}" class="rounded-lg px-3 py-1.5 hover:bg-blue-50">DISCLOSURE</a>
+            <a href="{{ route('investor.charter') }}" class="rounded-lg px-3 py-1.5 hover:bg-blue-50">INVESTOR CHARTER</a>
+            <a href="{{ route('annual.audit') }}" class="rounded-lg px-3 py-1.5 hover:bg-blue-50">ANNUAL COMPLIANCE AUDIT</a>
+            <a href="{{ route('legal.aml') }}" class="rounded-lg px-3 py-1.5 hover:bg-blue-50">ANTI MONEY LAUNDERING</a>
+            <a href="{{ route('upcoming.ipo') }}" class="rounded-lg px-3 py-1.5 hover:bg-blue-50">UPCOMING IPO</a>
+            <a href="{{ route('grievance.redressal') }}" class="rounded-lg px-3 py-1.5 hover:bg-blue-50">Grievance Redressal / Escalation Matrix</a>
+            <a href="{{ route('performance.login') }}" class="rounded-lg px-3 py-1.5 hover:bg-blue-50">WMR SPECIAL HOLDING</a>
         </div>
     </div>
 </header>

@@ -129,12 +129,7 @@
                                 We are providing services to our valuable customers
                             </h2>
                             <p class="mt-3 text-sm leading-relaxed text-slate-600 sm:text-base">
-                                Led by Proprietor <strong class="text-[#0A192F]">Ayusman Das</strong> (Individual Research Analyst, SEBI Reg. No.
-                                <span class="font-mono font-semibold text-[#0A192F]">INH000025841</span>, Former IA
-                                <span class="font-mono font-semibold text-[#0A192F]">INA000013651</span>, BSE Enlistment No.
-                                <span class="font-mono font-semibold text-[#0A192F]">7032</span>), Worth Market Research serves
-                                active traders and investors across India with Equity Cash, Stock Futures, Stock Options, Index, and
-                                MCX Commodity research.
+                                Our firm provides Commodity Trading, Future Trading and Option Trading in Equity &amp; Commodity Market. Its working include research of trading market and providing platform for trading to all the traders. We give exclusive service in trading market which consists of Intra Day or Short Term Positional. Some clients are very much satisfied with our work because we provide Online Trading services to them. Our firm or website is responsible and trustworthy because we recognize the needs of our customer and provide Online Trading Tips at reasonable tariff. We offer recommendation in trading market and valuations based on strong technical analysis. We provide excellent customer support to our clients.
                             </p>
                         </div>
 
@@ -232,9 +227,9 @@
                         [
                             'number' => '01',
                             'badge' => 'Vision',
-                            'title' => 'Trusted Research Standard',
-                            'description' => 'To set a benchmark for ethical, SEBI-compliant market research where every recommendation is backed by technical/fundamental rigor and honest risk disclosure.',
-                            'highlight' => 'SEBI-Compliant Rigor',
+                            'title' => 'Client Satisfaction & Personal Touch',
+                            'description' => 'To work for the end to end satisfaction of our client & Try To provide best of the financial services with personal touch.',
+                            'highlight' => 'End-to-End Satisfaction',
                             'bar' => 'from-[#0A192F] to-[#1E3A8A]',
                             'badgeBg' => 'bg-[#0A192F] text-white',
                             'iconBg' => 'bg-[#0A192F]/10 text-[#0A192F] group-hover:bg-[#0A192F] group-hover:text-white',
@@ -243,9 +238,9 @@
                         [
                             'number' => '02',
                             'badge' => 'Mission',
-                            'title' => 'Disciplined Execution',
-                            'description' => "To empower retail and HNI traders with timely entry, target, and stop-loss levels while matching services to each client's verified Risk Profile.",
-                            'highlight' => 'Risk-Profile Matched',
+                            'title' => 'Honest Advice & Quality Analysis',
+                            'description' => 'To give honest advice to all respected clients, Try To provide the highest quality report and analysis to the clients.',
+                            'highlight' => 'Highest Quality Reports',
                             'bar' => 'from-[#1E3A8A] to-[#2563EB]',
                             'badgeBg' => 'bg-[#1E3A8A] text-white',
                             'iconBg' => 'bg-[#1E3A8A]/10 text-[#1E3A8A] group-hover:bg-[#1E3A8A] group-hover:text-white',
@@ -254,9 +249,9 @@
                         [
                             'number' => '03',
                             'badge' => 'Goal',
-                            'title' => 'Long-Term Consistency',
-                            'description' => 'To eliminate emotional trading and speculative noise by combining structured risk management with continuous client education and transparent support.',
-                            'highlight' => 'Structured Discipline',
+                            'title' => 'Industry Leadership & Ethics',
+                            'description' => 'To become top Leader in our industry, our best ethical practices followed by industry, admired by internal and external customers.',
+                            'highlight' => 'Best Ethical Practices',
                             'bar' => 'from-[#2563EB] to-[#3B82F6]',
                             'badgeBg' => 'bg-[#2563EB] text-white',
                             'iconBg' => 'bg-[#2563EB]/10 text-[#2563EB] group-hover:bg-[#2563EB] group-hover:text-white',
