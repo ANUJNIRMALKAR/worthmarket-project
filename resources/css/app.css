@@ -48,9 +48,89 @@
 .wmr-marquee-track {
   display: flex;
   width: max-content;
-  animation: wmr-marquee 38s linear infinite;
+  animation: wmr-marquee 65s linear infinite;
 }
 
 .wmr-marquee-track:hover {
   animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wmr-marquee-track,
+  .wmr-bar-1,
+  .wmr-bar-2,
+  .wmr-bar-3,
+  .wmr-bar-4 {
+    animation: none;
+  }
+}
+
+/* Splash Screen Animations */
+@keyframes wmr-draw-stroke {
+  from {
+    stroke-dashoffset: 120;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes wmr-splash-up {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes wmr-bar-rise {
+  0%, 100% {
+    transform: scaleY(0.45);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+@keyframes wmr-progress-fill {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(0%);
+  }
+}
+
+.wmr-splash-line {
+  stroke-dasharray: 120;
+  stroke-dashoffset: 120;
+  animation: wmr-draw-stroke 0.85s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.wmr-splash-arrow {
+  stroke-dasharray: 40;
+  stroke-dashoffset: 40;
+  animation: wmr-draw-stroke 0.45s cubic-bezier(0.22, 1, 0.36, 1) 0.55s forwards;
+}
+
+.wmr-splash-fade {
+  opacity: 0;
+  animation: wmr-splash-up 0.55s ease-out 0.25s forwards;
+}
+
+.wmr-splash-fade-delay {
+  opacity: 0;
+  animation: wmr-splash-up 0.55s ease-out 0.45s forwards;
+}
+
+.wmr-bar-1 { height: 10px; transform-origin: bottom; animation: wmr-bar-rise 1s ease-in-out infinite 0.05s; }
+.wmr-bar-2 { height: 14px; transform-origin: bottom; animation: wmr-bar-rise 1s ease-in-out infinite 0.2s; }
+.wmr-bar-3 { height: 18px; transform-origin: bottom; animation: wmr-bar-rise 1s ease-in-out infinite 0.35s; }
+.wmr-bar-4 { height: 24px; transform-origin: bottom; animation: wmr-bar-rise 1s ease-in-out infinite 0.5s; }
+
+.wmr-splash-progress {
+  animation: wmr-progress-fill 2.1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
 }

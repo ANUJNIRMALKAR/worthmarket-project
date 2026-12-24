@@ -51,7 +51,7 @@ export default function EndlessCarousel({ services }: Props) {
         if (paused || total === 0) return;
         const timer = setInterval(() => {
             setActiveIndex((prev) => (prev + 1) % total);
-        }, 2000);
+        }, 5500);
         return () => clearInterval(timer);
     }, [paused, total]);
 

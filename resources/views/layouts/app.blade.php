@@ -16,6 +16,8 @@
     @stack('styles')
 </head>
 <body class="min-h-screen bg-white text-slate-900 antialiased selection:bg-[#0A192F] selection:text-white">
+    <x-splash-screen />
+
     <div id="wmr-disclaimer-modal"></div>
 
     <x-header />

@@ -177,7 +177,7 @@
 
                     const start = () => {
                         stop();
-                        timer = setInterval(() => goTo(current + 1), 3500);
+                        timer = setInterval(() => goTo(current + 1), 6000);
                     };
 
                     const stop = () => {
