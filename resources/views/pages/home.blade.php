@@ -1,78 +1,20 @@
 <x-app-layout>
-    {{-- Institutional Fintech Hero Banner with Full-Bleed Research Desk Background --}}
-    <section class="relative overflow-hidden border-b border-slate-200 py-16 sm:py-20">
+    {{-- Hero Banner: Centered Welcome Title over Full-Bleed Background --}}
+    <section class="relative flex min-h-[420px] items-center justify-center overflow-hidden border-b border-slate-200 py-20 sm:min-h-[480px] sm:py-24">
         <img
             src="{{ asset('images/heroes/home-hero.jpg') }}"
-            alt="Worth Market Research Desk"
+            alt="Worth Market Research"
             class="pointer-events-none absolute inset-0 h-full w-full object-cover object-center"
         />
-        <div class="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#04102B]/80 via-[#04102B]/50 to-[#04102B]/25"></div>
+        <div class="pointer-events-none absolute inset-0 bg-[#04102B]/55"></div>
 
-        <div class="relative mx-auto grid max-w-7xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
-            <div class="lg:col-span-6">
-                <span class="inline-flex items-center gap-2 rounded-full border border-white/25 bg-[#04102B]/55 px-4 py-1.5 text-xs font-semibold text-white backdrop-blur-sm">
-                    <span class="h-2 w-2 rounded-full bg-emerald-400"></span>
-                    SEBI Registered Research Analyst &bull; INH000025841
-                </span>
-
-                <h1 class="mt-5 font-heading text-4xl font-extrabold tracking-tight text-white drop-shadow-sm sm:text-5xl">
-                    Disciplined. Research. <span class="text-sky-400">Transparent.</span>
-                </h1>
-
-                <p class="mt-4 max-w-lg text-base leading-relaxed text-slate-100/95 drop-shadow-xs">
-                    Actionable Equity Cash, Futures, Options, Index, and MCX Commodity research backed by strict SEBI compliance and risk-managed levels.
-                </p>
-
-                <div class="mt-7 flex flex-wrap gap-3">
-                    <a href="{{ route('services') }}" class="inline-flex items-center gap-2 rounded-full bg-[#2563EB] px-6 py-3 text-sm font-semibold text-white shadow-lg transition hover:bg-[#1D4ED8]">
-                        <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
-                        Explore Research Packs &rarr;
-                    </a>
-                    <a href="{{ route('pricing') }}" class="inline-flex items-center gap-2 rounded-full border border-white/30 bg-white/15 px-6 py-3 text-sm font-semibold text-white backdrop-blur-sm transition hover:bg-white/25">
-                        <svg class="h-4 w-4 text-sky-300" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
-                        View Pricing Plans
-                    </a>
-                </div>
-            </div>
-
-            {{-- Right Regulatory Credentials Card --}}
-            <div class="lg:col-span-6">
-                <div class="mx-auto max-w-md rounded-3xl border border-white/80 bg-white/95 p-6 shadow-2xl backdrop-blur-md">
-                    <div class="flex items-center justify-between border-b border-slate-200/80 pb-4">
-                        <div>
-                            <p class="text-[11px] font-bold tracking-wider text-[#1D70F5] uppercase">Regulatory Credentials</p>
-                            <h2 class="mt-0.5 font-heading text-lg font-extrabold text-[#0B2249]">Worth Market Research</h2>
-                        </div>
-                        <span class="inline-flex items-center gap-1 rounded-full bg-emerald-50 px-3 py-1 text-[11px] font-bold text-emerald-700">
-                            <span class="h-1.5 w-1.5 rounded-full bg-emerald-500"></span>
-                            VERIFIED
-                        </span>
-                    </div>
-
-                    <dl class="mt-4 space-y-3 text-xs">
-                        <div class="flex justify-between gap-3 border-b border-slate-100 pb-2.5">
-                            <dt class="text-slate-500">Proprietor</dt>
-                            <dd class="font-bold text-[#0B2249]">Ayusman Das (Individual)</dd>
-                        </div>
-                        <div class="flex justify-between gap-3 border-b border-slate-100 pb-2.5">
-                            <dt class="text-slate-500">SEBI RA Reg. No.</dt>
-                            <dd class="font-mono font-bold text-[#1D70F5]">INH000025841</dd>
-                        </div>
-                        <div class="flex justify-between gap-3 border-b border-slate-100 pb-2.5">
-                            <dt class="text-slate-500">Former IA Reg. No.</dt>
-                            <dd class="font-mono font-semibold text-[#0B2249]">INA000013651</dd>
-                        </div>
-                        <div class="flex justify-between gap-3 border-b border-slate-100 pb-2.5">
-                            <dt class="text-slate-500">BSE Enlistment No.</dt>
-                            <dd class="font-mono font-bold text-[#0B2249]">7032</dd>
-                        </div>
-                        <div class="flex justify-between gap-3">
-                            <dt class="text-slate-500">Official UPI ID</dt>
-                            <dd class="font-mono font-bold text-emerald-700">worthmarket.ra@validboi</dd>
-                        </div>
-                    </dl>
-                </div>
-            </div>
+        <div class="relative mx-auto max-w-4xl px-4 text-center sm:px-6 lg:px-8">
+            <h1 class="font-heading text-3xl font-extrabold tracking-tight text-white uppercase drop-shadow-sm sm:text-5xl">
+                Welcome To Worth Market Research
+            </h1>
+            <p class="mt-4 text-sm font-semibold tracking-[0.2em] text-sky-300 uppercase drop-shadow-xs sm:text-base">
+                SEBI Registered Research Analyst
+            </p>
         </div>
     </section>
 
