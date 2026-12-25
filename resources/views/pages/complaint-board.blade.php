@@ -5,7 +5,7 @@
         subtitle="Monthly and annual investor complaint disclosures as mandated by SEBI Research Analyst regulations."
     />
 
-    <section class="bg-[#F8FAFC] py-16">
+    <section class="bg-[#F4FAF6] py-16">
         <div class="mx-auto max-w-7xl space-y-10 px-4 sm:px-6 lg:px-8">
             {{-- Table 1: Current Month --}}
             <div class="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-xs">

@@ -5,7 +5,7 @@
         subtitle="Explore all 14 SEBI-compliant research packs across MCX, Derivatives, Equity, and WMR Special segments."
     />
 
-    <section class="bg-[#F8FAFC] py-14 sm:py-16">
+    <section class="bg-[#F4FAF6] py-14 sm:py-16">
         <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             {{-- Filter Toolbar --}}
             <div class="flex flex-col gap-4 rounded-2xl border border-slate-200/90 bg-white p-4 shadow-2xs sm:flex-row sm:items-center sm:justify-between sm:px-6">
@@ -98,7 +98,7 @@
                             </p>
 
                             @if(count($previewFeatures) > 0)
-                                <ul class="mt-4 space-y-2 rounded-xl border border-slate-100 bg-[#F8FAFC] p-3.5">
+                                <ul class="mt-4 space-y-2 rounded-xl border border-slate-100 bg-[#F4FAF6] p-3.5">
                                     @foreach($previewFeatures as $feat)
                                         <li class="flex items-start gap-2 text-[11px] leading-snug text-slate-600">
                                             <svg class="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#2563EB]" fill="none" viewBox="0 0 24 24" stroke-width="2.2" stroke="currentColor">

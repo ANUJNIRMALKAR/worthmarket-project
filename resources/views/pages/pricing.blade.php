@@ -5,7 +5,7 @@
         subtitle="Transparent INR subscription plans across Equity, Derivatives, MCX, and WMR Special research packs."
     />
 
-    <section class="bg-[#F8FAFC] py-16">
+    <section class="bg-[#F4FAF6] py-16">
         <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <div class="flex flex-wrap items-center justify-between gap-4">
                 <div class="flex flex-wrap gap-2">

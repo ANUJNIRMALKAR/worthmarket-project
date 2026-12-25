@@ -15,7 +15,7 @@
     @vite(['resources/css/app.css', 'resources/js/app.js'])
     @stack('styles')
 </head>
-<body class="min-h-screen bg-white text-slate-900 antialiased selection:bg-[#0A192F] selection:text-white">
+<body class="min-h-screen bg-[#F4FAF6] text-slate-900 antialiased selection:bg-[#064E3B] selection:text-white">
     <x-splash-screen />
 
     <div id="wmr-disclaimer-modal"></div>

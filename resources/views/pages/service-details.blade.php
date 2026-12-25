@@ -5,7 +5,7 @@
         :subtitle="$service['short_desc']"
     />
 
-    <section class="bg-[#F8FAFC] py-16">
+    <section class="bg-[#F4FAF6] py-16">
         <div class="mx-auto grid max-w-7xl gap-8 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
             <div class="space-y-6 lg:col-span-8">
                 <div class="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8">

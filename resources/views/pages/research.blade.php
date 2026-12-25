@@ -5,7 +5,7 @@
         subtitle="Verify your contact details to access historical research TrackSheets."
     />
 
-    <section class="bg-[#F8FAFC] py-14 sm:py-16">
+    <section class="bg-[#F4FAF6] py-14 sm:py-16">
         <div class="mx-auto max-w-xl px-4 sm:px-6">
             <div class="overflow-hidden rounded-2xl border border-slate-200/90 bg-white shadow-lg shadow-slate-900/5">
                 {{-- Top Accent Bar --}}

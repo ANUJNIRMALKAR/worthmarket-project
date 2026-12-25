@@ -5,7 +5,7 @@
         subtitle="Investor Charter in respect of Research Analysts (SEBI Reg. No. INH000025841)."
     />
 
-    <section class="bg-[#F8FAFC] py-16">
+    <section class="bg-[#F4FAF6] py-16">
         <div class="mx-auto max-w-4xl space-y-6 px-4 sm:px-6">
             @foreach([
                 ['title' => 'A. Vision and Mission Statements for investors', 'items' => [

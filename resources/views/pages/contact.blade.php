@@ -9,7 +9,7 @@
         subtitle="Reach our compliance, onboarding, or client support desk in Vadodara and Indore."
     />
 
-    <section class="bg-[#F8FAFC] py-14 sm:py-16">
+    <section class="bg-[#F4FAF6] py-14 sm:py-16">
         <div class="mx-auto grid max-w-7xl gap-8 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
             {{-- Left: 7-Field Contact Form --}}
             <div class="overflow-hidden rounded-2xl border border-slate-200/90 bg-white shadow-lg shadow-slate-900/5 lg:col-span-7">
@@ -119,14 +119,18 @@
                         </div>
 
                         <div class="flex items-start gap-3">
-                            <span class="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-white/10 text-sky-300">
-                                <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 0 1-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 0 0-1.091-.852H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25Z" />
+                            <span class="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[#25D366] text-white">
+                                <svg class="h-4 w-4 fill-current" viewBox="0 0 24 24">
+                                    <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.47 0 .11 5.36.11 11.95c0 2.11.55 4.17 1.6 5.98L0 24l6.23-1.63a11.9 11.9 0 0 0 5.83 1.49h.01c6.59 0 11.95-5.36 11.95-11.95 0-3.19-1.24-6.19-3.5-8.43Zm-8.46 18.36h-.01a9.9 9.9 0 0 1-5.05-1.38l-.36-.22-3.7.97.99-3.6-.24-.37a9.9 9.9 0 0 1-1.52-5.29c0-5.46 4.44-9.9 9.91-9.9 2.65 0 5.14 1.03 7.01 2.9a9.84 9.84 0 0 1 2.9 7.01c0 5.46-4.44 9.89-9.93 9.89Z"/>
                                 </svg>
                             </span>
                             <div>
-                                <p class="text-xs font-bold text-white uppercase">Phone &amp; Helpline</p>
-                                <p class="mt-0.5 font-mono text-xs text-sky-200">{{ $site['phone'] }} / {{ $site['helpline'] }}</p>
+                                <p class="text-xs font-bold text-white uppercase">Meta WhatsApp &amp; Helpline</p>
+                                <p class="mt-0.5 font-mono text-xs text-[#4ADE80]">
+                                    <a href="tel:+91{{ $site['phone'] }}" class="hover:underline">+91 {{ $site['phone'] }}</a>
+                                    <span class="mx-1 text-slate-400">/</span>
+                                    <span class="text-sky-200">{{ $site['helpline'] }}</span>
+                                </p>
                             </div>
                         </div>
 

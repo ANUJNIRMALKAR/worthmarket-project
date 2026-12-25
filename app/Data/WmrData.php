@@ -23,7 +23,7 @@ class WmrData
             'sebi_office' => 'Western Regional Office (WRO), SEBI Bhavan, Western Regional Office, Panchvati 1st Lane, Gulbai Tekra Road, Ahmedabad - 380006, Gujarat',
             'address_vadodara' => '21/476, OM FLAT, NEW IPCL ROAD, BHAILAL MARRIAGE HALL, GORWA, VADODARA, Gujarat, 390016',
             'address_indore' => '614-MR-3 Mahalaxmi Nagar, Indore, Madhya Pradesh, 452010',
-            'whatsapp_url' => 'https://api.whatsapp.com/send/?phone=917089789789&text=Hello%20Worth%20Market%20Research',
+            'whatsapp_url' => 'https://api.whatsapp.com/send/?phone=918821882200&text=Hello%20Worth%20Market%20Research',
             'ticker_notice' => "KINDLY NOTE THAT WORTH MARKET RESEARCH INVESTMENT ADVISOR Don't PROVIDE ANY PROFIT / LOSS SHARING SERVICES, GUARANTEED PROFIT SERVICES & SERVICES WHICH ARE NOT MENTIONED IN OUR WEBSITE. IF ANY PERSON TRIES TO SELL ANY SUCH SERVICE, PLEASE CALL ON (+91)-7089789789. INVESTMENT IN STOCK/ COMMODITY/ CURRENCY MARKETS IS SUBJECT TO MARKET RISK. WE SUGGEST YOU TO EVALUATE YOUR OWN CREDIT RISK BEFORE OPTING ANY OF OUR SERVICES.",
         ];
     }

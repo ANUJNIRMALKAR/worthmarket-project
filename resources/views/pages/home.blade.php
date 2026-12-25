@@ -6,30 +6,30 @@
             alt="Worth Market Research"
             class="pointer-events-none absolute inset-0 h-full w-full object-cover object-center"
         />
-        <div class="pointer-events-none absolute inset-0 bg-[#04102B]/55"></div>
+        <div class="pointer-events-none absolute inset-0 bg-[#042F24]/60"></div>
 
         <div class="relative mx-auto max-w-4xl px-4 text-center sm:px-6 lg:px-8">
             <h1 class="font-heading text-3xl font-extrabold tracking-tight text-white uppercase drop-shadow-sm sm:text-5xl">
                 Welcome To Worth Market Research
             </h1>
-            <p class="mt-4 text-sm font-semibold tracking-[0.2em] text-sky-300 uppercase drop-shadow-xs sm:text-base">
+            <p class="mt-4 text-sm font-semibold tracking-[0.2em] text-emerald-300 uppercase drop-shadow-xs sm:text-base">
                 SEBI Registered Research Analyst
             </p>
         </div>
     </section>
 
     {{-- Dribbble-Style Endless Carousel (3-Card Center-Scaled Step-and-Dwell Loop) --}}
-    <section class="bg-[#F4F5F7] py-12 border-y border-slate-200/70">
+    <section class="border-y border-emerald-200/70 bg-[#ECF7F1] py-12">
         <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <div class="text-center">
                 <div class="mx-auto flex max-w-2xl items-center justify-center gap-4">
-                    <div class="h-px flex-1 bg-slate-300/80"></div>
-                    <h2 class="font-heading text-2xl font-extrabold text-[#0B2249] sm:text-3xl">
+                    <div class="h-px flex-1 bg-emerald-200/90"></div>
+                    <h2 class="font-heading text-2xl font-extrabold text-[#064E3B] sm:text-3xl">
                         Choose Your Research Segment
                     </h2>
-                    <div class="h-px flex-1 bg-slate-300/80"></div>
+                    <div class="h-px flex-1 bg-emerald-200/90"></div>
                 </div>
-                <p class="mt-2 text-sm text-slate-500">
+                <p class="mt-2 text-sm text-slate-600">
                     Explore our 14 SEBI-compliant advisory packs across MCX, Equity, Futures &amp; Options
                 </p>
             </div>
@@ -37,7 +37,7 @@
             <div id="wmr-endless-carousel" data-services='@json($services)'></div>
 
             <div class="mt-2 text-center">
-                <a href="{{ route('services') }}" class="text-xs font-bold text-[#1D70F5] hover:underline">
+                <a href="{{ route('services') }}" class="text-xs font-bold text-[#047857] hover:underline">
                     View All 14 Research Packs →
                 </a>
             </div>
@@ -45,17 +45,17 @@
     </section>
 
     {{-- Bottom 2-Card Split: Mandatory Client Onboarding + Client Testimonials with Verified Rating --}}
-    <section class="border-t border-slate-200/70 bg-white py-14 sm:py-16">
+    <section class="border-t border-emerald-200/70 bg-[#F4FAF6] py-14 sm:py-16">
         <div class="mx-auto grid max-w-7xl gap-6 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
             {{-- Left: SEBI Compliance Onboarding Card --}}
-            <div class="flex flex-col justify-between gap-6 rounded-2xl border border-blue-100 bg-[#F3F8FF] p-6 sm:flex-row sm:items-center lg:col-span-6">
+            <div class="flex flex-col justify-between gap-6 rounded-2xl border border-emerald-200/80 bg-white p-6 shadow-xs sm:flex-row sm:items-center lg:col-span-6">
                 <div class="flex items-start gap-4 sm:max-w-xs">
-                    <div class="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-white text-[#1D70F5] shadow-xs">
+                    <div class="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-emerald-50 text-[#047857] shadow-2xs">
                         <svg class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
                     </div>
                     <div>
-                        <span class="text-[10px] font-bold tracking-wider text-[#1D70F5] uppercase">SEBI Compliance</span>
-                        <h3 class="mt-0.5 font-heading text-lg font-extrabold text-[#0B2249]">
+                        <span class="text-[10px] font-bold tracking-wider text-[#047857] uppercase">SEBI Compliance</span>
+                        <h3 class="mt-0.5 font-heading text-lg font-extrabold text-[#064E3B]">
                             Mandatory Client Onboarding
                         </h3>
                         <p class="mt-1 text-xs leading-relaxed text-slate-600">
@@ -64,13 +64,13 @@
                     </div>
                 </div>
 
-                <div class="hidden h-24 w-px bg-blue-200/80 sm:block"></div>
+                <div class="hidden h-24 w-px bg-emerald-200/80 sm:block"></div>
 
-                <ul class="space-y-2.5 text-xs font-semibold text-[#0B2249] shrink-0">
-                    <li><a href="{{ route('mitc') }}" class="flex items-center gap-2 hover:text-[#1D70F5]"><span class="text-[#1D70F5]">✓</span> Complete MITC &amp; KYC</a></li>
-                    <li><a href="{{ route('risk.profile') }}" class="flex items-center gap-2 hover:text-[#1D70F5]"><span class="text-[#1D70F5]">✓</span> Take Risk Profile Quiz</a></li>
-                    <li><a href="{{ route('service.agreement') }}" class="flex items-center gap-2 hover:text-[#1D70F5]"><span class="text-[#1D70F5]">✓</span> Verify Service Agreement</a></li>
-                    <li><a href="{{ route('ipv') }}" class="flex items-center gap-2 hover:text-[#1D70F5]"><span class="text-[#1D70F5]">✓</span> Complete IPV Verification</a></li>
+                <ul class="space-y-2.5 text-xs font-semibold text-[#064E3B] shrink-0">
+                    <li><a href="{{ route('mitc') }}" class="flex items-center gap-2 hover:text-[#047857]"><span class="text-[#059669]">✓</span> Complete MITC &amp; KYC</a></li>
+                    <li><a href="{{ route('risk.profile') }}" class="flex items-center gap-2 hover:text-[#047857]"><span class="text-[#059669]">✓</span> Take Risk Profile Quiz</a></li>
+                    <li><a href="{{ route('service.agreement') }}" class="flex items-center gap-2 hover:text-[#047857]"><span class="text-[#059669]">✓</span> Verify Service Agreement</a></li>
+                    <li><a href="{{ route('ipv') }}" class="flex items-center gap-2 hover:text-[#047857]"><span class="text-[#059669]">✓</span> Complete IPV Verification</a></li>
                 </ul>
             </div>
 
@@ -86,7 +86,7 @@
                     </div>
                     <div id="wmr-rev-list" class="space-y-2.5">
                         @foreach($testimonials as $idx => $t)
-                            <div data-rev-item="{{ $idx }}" class="rounded-xl border border-slate-100 bg-[#F8FAFC] p-3 {{ $idx >= 2 ? 'hidden' : '' }}">
+                            <div data-rev-item="{{ $idx }}" class="rounded-xl border border-slate-100 bg-[#F4FAF6] p-3 {{ $idx >= 2 ? 'hidden' : '' }}">
                                 <p class="text-[11px] italic leading-relaxed text-slate-600">"{{ $t['quote'] }}"</p>
                                 <p class="mt-1 text-[11px] font-bold text-[#0B2249]">
                                     — {{ $t['name'] }} <span class="font-medium text-[#1D70F5]">({{ $t['role'] }})</span>

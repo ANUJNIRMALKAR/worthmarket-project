@@ -5,13 +5,13 @@
         subtitle="SEBI-Registered Research Analyst (INH000025841) committed to disciplined market research and transparent client onboarding."
     />
 
-    <section class="bg-white py-16">
+    <section class="bg-[#F4FAF6] py-16">
         <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-            <div class="overflow-hidden rounded-3xl border border-slate-200/90 bg-white shadow-lg shadow-slate-900/5">
+            <div class="overflow-hidden rounded-3xl border border-emerald-200/80 bg-[#F9FCFA] shadow-lg shadow-emerald-950/5">
                 {{-- Top: Upward-Moving Vertical Carousel --}}
                 <div
                     id="about-vertical-carousel"
-                    class="relative overflow-hidden bg-gradient-to-br from-[#04102B] via-[#0B2C6B] to-[#1D4ED8] text-white"
+                    class="relative overflow-hidden bg-gradient-to-br from-[#042F24] via-[#064E3B] to-[#047857] text-white"
                 >
                     {{-- Subtle decorative radial glow --}}
                     <div class="pointer-events-none absolute -top-20 -right-20 h-64 w-64 rounded-full bg-sky-400/20 blur-3xl"></div>
@@ -133,7 +133,7 @@
                             </p>
                         </div>
 
-                        <div class="rounded-2xl border border-slate-200/80 bg-[#F8FAFC] p-4 lg:col-span-4">
+                        <div class="rounded-2xl border border-slate-200/80 bg-[#F4FAF6] p-4 lg:col-span-4">
                             <p class="text-[10px] font-bold tracking-wider text-slate-400 uppercase">Verified Registrations</p>
                             <div class="mt-2.5 space-y-2 text-xs">
                                 <div class="flex items-center justify-between gap-2">

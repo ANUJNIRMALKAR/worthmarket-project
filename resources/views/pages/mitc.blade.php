@@ -5,7 +5,7 @@
         subtitle="Most Important Terms and Conditions (MITC) & mandatory SEBI KYC verification form."
     />
 
-    <section class="bg-[#F8FAFC] py-14 sm:py-16">
+    <section class="bg-[#F4FAF6] py-14 sm:py-16">
         <div class="mx-auto max-w-4xl px-4 sm:px-6">
             <div class="overflow-hidden rounded-2xl border border-slate-200/90 bg-white shadow-lg shadow-slate-900/5">
                 <div class="h-1.5 w-full bg-gradient-to-r from-[#0A192F] via-[#1E3A8A] to-[#2563EB]"></div>

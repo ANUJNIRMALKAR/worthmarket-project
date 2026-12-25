@@ -5,7 +5,7 @@
         subtitle="Annual SEBI Research Analyst compliance audit status across financial years."
     />
 
-    <section class="bg-[#F8FAFC] py-16">
+    <section class="bg-[#F4FAF6] py-16">
         <div class="mx-auto max-w-4xl px-4 sm:px-6">
             <div class="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-xs">
                 <div class="bg-[#0A192F] px-6 py-4 text-white">

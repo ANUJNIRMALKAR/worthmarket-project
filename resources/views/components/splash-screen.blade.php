@@ -5,7 +5,7 @@
 <div
     id="wmr-splash"
     aria-hidden="true"
-    class="fixed inset-0 z-[9999] flex flex-col items-center justify-center bg-[#06183D] px-6 text-white transition-opacity duration-500 ease-out"
+    class="fixed inset-0 z-[9999] flex flex-col items-center justify-center bg-gradient-to-b from-[#03221A] via-[#053B2D] to-[#021A14] px-6 text-white transition-opacity duration-500 ease-out"
 >
     {{-- Skip only on internal same-site navigation (always show on Home, direct entry, or browser reload) --}}
     <script>
@@ -24,14 +24,14 @@
     {{-- Minimal Bars + Progress Line Only --}}
     <div class="flex flex-col items-center gap-3">
         <div class="flex h-6 items-end gap-1.5">
-            <span class="w-1.5 rounded-t bg-[#1E3A8A] wmr-bar-1"></span>
-            <span class="w-1.5 rounded-t bg-[#2563EB] wmr-bar-2"></span>
-            <span class="w-1.5 rounded-t bg-[#3B82F6] wmr-bar-3"></span>
-            <span class="w-1.5 rounded-t bg-[#38BDF8] wmr-bar-4"></span>
+            <span class="w-1.5 rounded-t bg-[#065F46] wmr-bar-1"></span>
+            <span class="w-1.5 rounded-t bg-[#059669] wmr-bar-2"></span>
+            <span class="w-1.5 rounded-t bg-[#10B981] wmr-bar-3"></span>
+            <span class="w-1.5 rounded-t bg-[#34D399] wmr-bar-4"></span>
         </div>
 
-        <div class="h-[2px] w-44 overflow-hidden rounded-full bg-white/10">
-            <div class="h-full rounded-full bg-gradient-to-r from-[#2563EB] via-[#38BDF8] to-white wmr-splash-progress"></div>
+        <div class="h-[2px] w-44 overflow-hidden rounded-full bg-white/15">
+            <div class="h-full rounded-full bg-gradient-to-r from-[#059669] via-[#34D399] to-emerald-100 wmr-splash-progress"></div>
         </div>
     </div>
 </div>
